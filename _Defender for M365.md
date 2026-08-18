@@ -1,11 +1,8 @@
 # INVESTIGATION OF M365 MAILBOX COMPROMISE.
 
 **Environment:** Platform: Microsoft 365 (Exchange Online, Azure AD, Defender for Office 365)
-				 
 				 Users: Corporate staff with Outlook desktop, mobile, and web access
-				 
-				 Security Controls: Conditional Access policies, Multi-Factor Authentication (MFA) (partially enforced)                     
-				 Microsoft Defender for Office 365 (ATP), and Audit logging enabled.
+				 Security Controls: Conditional Access policies, Multi-Factor Authentication (MFA) (partially enforced)                     Microsoft Defender for Office 365 (ATP), and Audit logging enabled.
 
 **Tools used:**  Microsoft 365 Security & Compliance Center → Audit logs, mailbox investigation
 
