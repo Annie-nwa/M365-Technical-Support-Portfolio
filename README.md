@@ -24,11 +24,6 @@ Remote-ready across US, Canada, and Australia time zones.
 | Microsoft Identity | Entra ID administration, authentication and access management |
 | Automation | PnP PowerShell, Power BI reporting, Airtable/Zapier workflows |
 
-## Case studies
-
-- [SharePoint External Access Misconfiguration](case-studies/sharepoint-external-access.md)
-- [OneDrive Provisioning and Recovery](case-studies/onedrive-recovery.md)
-- [Purview RBAC and eDiscovery Role Assignment](case-studies/purview-rbac.md)
 
 ## Contact
 
