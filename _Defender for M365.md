@@ -4,14 +4,10 @@
 				 Users: Corporate staff with Outlook desktop, mobile, and web access.
 				 Security Controls: Conditional Access policies, Multi-Factor Authentication (MFA) (partially enforced).                    Microsoft Defender for Office 365 (ATP), and Audit logging enabled.
 
-**Tools used:**  Microsoft 365 Security & Compliance Center → Audit logs, mailbox investigation
-
-                 Azure AD Sign-in Logs → Detect suspicious login locations/IPs
-				 
-                 Exchange Admin Center (EAC) → Check mailbox rules, forwarding settings
-				 
-                 Microsoft Purview (Compliance portal) → eDiscovery and preservation
-				 
+**Tools used:**  Microsoft 365 Security & Compliance Center → Audit logs, mailbox investigation,
+                 Azure AD Sign-in Logs → Detect suspicious login locations/IPs,
+                 Exchange Admin Center (EAC) → Check mailbox rules, forwarding settings,
+                 Microsoft Purview (Compliance portal) → eDiscovery and preservation,
                  PowerShell (EXO modules) → Deep inspection and remediation scripts.
 
 ## Situation
