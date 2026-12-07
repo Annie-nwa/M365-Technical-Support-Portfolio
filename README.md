@@ -2,7 +2,7 @@
 
 Microsoft 365 Technical Support Engineer specializing in Exchange Online, Azure AD, SharePoint Online, Teams, OneDrive, Intune, and Microsoft Purview. Scrum Master certified, with automation and data skills in PowerShell, Python, SQL, and Power BI.
 
-Remote-ready across US, Canada, and Australia time zones.
+Remote-ready across Nigeria, Europe, US, Canada, and Australia time zones.
 
 ## What's in this repo
 
